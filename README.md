@@ -1,0 +1,1 @@
+Parses a YAML cron schedule file and prints Prometheus scrape targets as plain text lines stamped exclusively with UTC timestamps.
